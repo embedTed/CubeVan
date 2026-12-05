@@ -14,12 +14,25 @@ typedef struct
     int val;
     node *left;
     node *right;
-    node *next;
-    node *prev;
 } self;
+
 void init(self *c, int n)
 {
     c->space = n;
+    node *left;
+}
+
+int Front(self)
+{
+}
+int Rear(self)
+{
+}
+bool isEmpty(self)
+{
+}
+bool isFull(self)
+{
 }
 int main()
 {

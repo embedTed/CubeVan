@@ -1,0 +1,17 @@
+{
+"name": "Van Mission Control Development",
+"image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+"features": {
+"ghcr.io/devcontainers/features/common-utils:2": {}
+},
+"customizations": {
+"vscode": {
+"extensions": [
+"ms-vscode.cpptools",
+"ms-vscode.cmake-tools"
+]
+}
+},
+"postCreateCommand": "sudo apt-get update && sudo apt-get install -y build-essential gcc gdb cmake ninja-build git clang-format",
+"remoteUser": "vscode"
+}

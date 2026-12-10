@@ -8,14 +8,14 @@ typedef struct
     float cabin_temp;
 } Telemetry;
 
-const char* evaluate_battery(const Telemetry* data) 
+const char *evaluate_battery(const Telemetry *data)
 {
-    if(data == NULL)
+    if (data == NULL)
     {
         return "INVALID TELEMETRY";
     }
 
-    if(data->battery_voltage < 12.0f)
+    if (data->battery_voltage < 12.0f)
     {
         return "BATTERY LESS THAN 12V";
     }
@@ -23,7 +23,7 @@ const char* evaluate_battery(const Telemetry* data)
     return "BATTERY NORMAL";
 }
 
-void display_telemetry(const Telemetry* data) 
+void display_telemetry(const Telemetry *data)
 {
     printf("-----Telemetry-----\n");
     printf("Battery Voltage: %f", data->battery_voltage);
@@ -32,16 +32,13 @@ void display_telemetry(const Telemetry* data)
     printf("Water level: %f", data->water_lvl);
 }
 
-
 int main()
 {
     Telemetry van_data = {
         .battery_voltage = 12.3,
         .water_lvl = 4.2,
         .cabin_temp = 72.3,
-        .solar_voltage = 5.3
-    };
+        .solar_voltage = 5.3};
 
     display_telemetry(&van_data);
-
 }
